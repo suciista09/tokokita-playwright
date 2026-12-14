@@ -1,7 +1,7 @@
 # TokoKita Chat – Playwright UI Tests (with Playwright Test Agents)
 
 ## About the framework
-UI test automation for the **TokoKita support chatbot** web page (repo: [ai-support-bot-evals](https://github.com/suciista09/ai-support-bot-evals)), written in **TypeScript** with **Playwright Test**.
+UI test automation for the **TokoKita support chatbot** web page (repo: [ai-support-bot-evals](https://github.com/suciista09/ai-support-bot-evals)), written in **TypeScript** with **Playwright Test**
 
 The test plan and the tests were created with the **Playwright Test Agents** running in Claude Code, then reviewed and edited by hand:
 
